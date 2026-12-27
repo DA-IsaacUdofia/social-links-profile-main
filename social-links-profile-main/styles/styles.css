@@ -1,0 +1,111 @@
+* {
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+    border: 0;
+}
+
+@font-face {
+    font-family: "Inter";
+    src: url("../assets/fonts/Inter-VariableFont_slnt,wght.ttf") format("truetype");
+    font-weight: 100 900;
+    font-style: normal;
+    font-display: swap;
+}
+
+:root {
+    --Green: hsl(75, 94%, 57%); 
+    --White: hsl(0, 0%, 100%); 
+    --Grey-700: hsl(0, 0%, 20%);  
+    --Grey-800: hsl(0, 0%, 12%); 
+    --Grey-900: hsl(0, 0%, 8%);
+}
+
+body {
+    font-family: "Inter", sans-serif;
+    background-color: var(--Grey-900);
+    color: var(--White);
+    display: grid;
+    padding: 1.5rem;
+    text-align: center;
+    min-height: 100svh;
+    place-items: center;
+}
+
+.card {
+    background-color: var(--Grey-800);
+    border-radius: 12px;
+    width: 100%;
+    max-width: 24em;
+    height: auto;
+    gap: 12px;
+    padding: 24px;
+    display: flex;
+    flex-direction: column;
+}
+
+.avatar {
+    border-radius: 100%;
+    width: 5.5rem;
+    height: auto;
+    align-self: center;
+    margin: 8px;
+}
+
+h1 {
+    font-weight: 600;
+    font-size: 1.5rem;
+}
+.location {
+    color: var(--Green);
+    font-weight: 600;
+    font-size: 14px;
+    line-height: 1.2;
+}
+
+.bio {
+    font-size: 14px;
+    line-height: 1.5;
+    font-weight: 400;
+    margin-block: 12px;
+}
+
+.social-links {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.social-links a {
+    text-decoration: none;
+    display: block;
+    width: 100%;
+    padding: 12px;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: 700;
+    color: inherit;
+    background-color: var(--Grey-700);
+    transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.social-links a:hover,
+.social-links a:focus-visible {
+    background-color: var(--Green);
+    color: var(--Grey-900);
+}
+.attribution {
+    font-size: 0.6875rem;
+    text-align: center;
+}
+
+.attribution a {
+    color: var(--Green);
+}
+@media (min-width: 768px) {
+    .card {
+        padding: 40px;
+    }
+
+}
